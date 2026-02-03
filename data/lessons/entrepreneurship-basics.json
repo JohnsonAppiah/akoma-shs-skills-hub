@@ -1,0 +1,58 @@
+{
+  "pillarId": "entrepreneurship-basics",
+  "pillarName": "Entrepreneurship Basics",
+  "lessons": [
+    {
+      "id": "eb-1",
+      "title": "Finding a Small Business Idea",
+      "text": "A good business idea solves a real problem. Look around your community for needs such as clean water, phone charging, or school supplies. Start small and test your idea.",
+      "video": {
+        "title": "Business Ideas (offline placeholder)",
+        "duration": "2 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What makes a business idea strong?",
+          "options": ["It solves a real problem", "It copies blindly", "It is secret"],
+          "answer": 0
+        },
+        {
+          "question": "Where can you find ideas?",
+          "options": ["Community needs", "Only online", "In dreams only"],
+          "answer": 0
+        },
+        {
+          "question": "How should you start?",
+          "options": ["Start small and test", "Spend all money", "Wait forever"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "eb-2",
+      "title": "Simple Pricing and Profit",
+      "text": "Price is the amount you charge. Profit is what is left after costs. To earn profit, your price must be higher than your costs. Track your costs for materials, transport, and time.",
+      "video": {
+        "title": "Pricing and Profit (offline placeholder)",
+        "duration": "3 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is profit?",
+          "options": ["Money left after costs", "Total sales", "Only expenses"],
+          "answer": 0
+        },
+        {
+          "question": "To make profit, price should be...",
+          "options": ["Higher than costs", "Lower than costs", "Equal to zero"],
+          "answer": 0
+        },
+        {
+          "question": "Why track costs?",
+          "options": ["To know your profit", "To forget expenses", "To confuse yourself"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

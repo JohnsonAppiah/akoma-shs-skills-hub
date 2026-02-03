@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b6fa4" />
+    <title>Akoma - SHS Skills Hub</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">This app needs JavaScript to work offline.</div>
+    </noscript>
+
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">Akoma</div>
+        <div class="tagline">Practical skills for life after school</div>
+      </div>
+      <div class="status">
+        <span id="networkStatus" class="status-pill">Offline</span>
+        <button id="syncBtn" class="btn btn-light" type="button">
+          Sync progress
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="profileSection" class="card">
+        <h2>Student Profile</h2>
+        <div class="field">
+          <label for="studentName">Student name</label>
+          <input id="studentName" type="text" placeholder="e.g., Ama Mensah" />
+        </div>
+        <div class="field">
+          <label for="studentSchool">School</label>
+          <input id="studentSchool" type="text" placeholder="e.g., Tamale SHS" />
+        </div>
+        <button id="saveProfile" class="btn" type="button">Save</button>
+        <p id="activeStudentHint" class="hint"></p>
+      </section>
+
+      <section id="view-home" class="view">
+        <h2>Life Skill Pillars</h2>
+        <div id="pillarsGrid" class="grid"></div>
+      </section>
+
+      <section id="view-pillar" class="view hidden">
+        <button id="backToHome" class="btn btn-light" type="button">
+          Back to pillars
+        </button>
+        <h2 id="pillarTitle"></h2>
+        <div class="progress-summary">
+          <div id="pillarProgressText" class="progress-text"></div>
+          <div class="progress-bar">
+            <div id="pillarProgressFill" class="progress-fill"></div>
+          </div>
+        </div>
+        <div id="lessonsList" class="list"></div>
+      </section>
+
+      <section id="view-lesson" class="view hidden">
+        <button id="backToPillar" class="btn btn-light" type="button">
+          Back to lessons
+        </button>
+        <h2 id="lessonTitle"></h2>
+        <p id="lessonText" class="lesson-text"></p>
+        <div id="lessonVideo" class="video-placeholder hidden"></div>
+        <div id="quizSection" class="quiz"></div>
+        <div class="lesson-actions">
+          <button id="markCompleted" class="btn" type="button">
+            Mark as completed
+          </button>
+          <div id="completionStatus" class="completion-status"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Offline-first learning for SHS students.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

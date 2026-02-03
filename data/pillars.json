@@ -1,0 +1,32 @@
+[
+  {
+    "id": "financial-literacy",
+    "name": "Financial Literacy",
+    "short": "FL",
+    "color": "#1f7a8c"
+  },
+  {
+    "id": "career-future-planning",
+    "name": "Career & Future Planning",
+    "short": "CF",
+    "color": "#5a6f2b"
+  },
+  {
+    "id": "digital-citizenship",
+    "name": "Digital Citizenship",
+    "short": "DC",
+    "color": "#7a4e1f"
+  },
+  {
+    "id": "communication-soft-skills",
+    "name": "Communication & Soft Skills",
+    "short": "CS",
+    "color": "#6b3e76"
+  },
+  {
+    "id": "entrepreneurship-basics",
+    "name": "Entrepreneurship Basics",
+    "short": "EB",
+    "color": "#1f5f99"
+  }
+]

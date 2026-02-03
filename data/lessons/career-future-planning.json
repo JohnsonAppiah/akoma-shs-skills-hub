@@ -1,0 +1,58 @@
+{
+  "pillarId": "career-future-planning",
+  "pillarName": "Career & Future Planning",
+  "lessons": [
+    {
+      "id": "cf-1",
+      "title": "Exploring Career Interests",
+      "text": "Your interests and strengths can guide your career choices. Think about subjects you enjoy, tasks you are good at, and problems you like solving. Talk to adults in careers you admire to learn more.",
+      "video": {
+        "title": "Career Interests (offline placeholder)",
+        "duration": "2 minutes"
+      },
+      "quiz": [
+        {
+          "question": "Why should you think about your interests?",
+          "options": ["They can guide your career choices", "They do not matter", "They are only for hobbies"],
+          "answer": 0
+        },
+        {
+          "question": "Who can you talk to about careers?",
+          "options": ["Adults in jobs you admire", "Only your friends", "No one"],
+          "answer": 0
+        },
+        {
+          "question": "Which is a strength?",
+          "options": ["Giving up easily", "Solving problems", "Always being late"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "cf-2",
+      "title": "Building a Simple CV",
+      "text": "A CV is a short document that shows your education, skills, and activities. Keep it clear and honest. List your school, clubs, volunteer work, and any skills like computer use or public speaking.",
+      "video": {
+        "title": "Simple CV Tips (offline placeholder)",
+        "duration": "3 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is a CV for?",
+          "options": ["Showing your skills and education", "Sharing gossip", "Telling jokes"],
+          "answer": 0
+        },
+        {
+          "question": "What should you include?",
+          "options": ["School and activities", "Rumors", "Fake achievements"],
+          "answer": 0
+        },
+        {
+          "question": "How should a CV be written?",
+          "options": ["Clear and honest", "Confusing and long", "Only in slang"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "pillarId": "digital-citizenship",
+  "pillarName": "Digital Citizenship",
+  "lessons": [
+    {
+      "id": "dc-1",
+      "title": "Staying Safe Online",
+      "text": "Online safety means protecting your personal information. Do not share passwords or private details. Use strong passwords and log out of shared devices.",
+      "video": {
+        "title": "Online Safety (offline placeholder)",
+        "duration": "2 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What should you keep private?",
+          "options": ["Your password", "Your favorite song", "Your school name"],
+          "answer": 0
+        },
+        {
+          "question": "Why use a strong password?",
+          "options": ["To protect your account", "To show off", "To waste time"],
+          "answer": 0
+        },
+        {
+          "question": "When should you log out?",
+          "options": ["After using a shared device", "Only on weekends", "Never"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "dc-2",
+      "title": "Spotting Misinformation",
+      "text": "Misinformation is false or misleading information. Before sharing, check the source and look for evidence. If something seems too shocking, pause and verify.",
+      "video": {
+        "title": "Spotting Misinformation (offline placeholder)",
+        "duration": "3 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is misinformation?",
+          "options": ["False or misleading information", "School homework", "A phone charger"],
+          "answer": 0
+        },
+        {
+          "question": "What should you do before sharing news?",
+          "options": ["Check the source", "Share immediately", "Ignore all facts"],
+          "answer": 0
+        },
+        {
+          "question": "If a story feels shocking, you should...",
+          "options": ["Verify it", "Forward it quickly", "Assume it is true"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

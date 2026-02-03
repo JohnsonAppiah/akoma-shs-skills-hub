@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b6fa4" />
+    <title>Akoma - Admin</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">Akoma</div>
+        <div class="tagline">Teacher / Admin View</div>
+      </div>
+      <div class="status">
+        <a class="btn btn-light" href="./index.html">Back to app</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Student Progress (Local Device)</h2>
+        <p class="hint">
+          This view reads data stored on this device only. It does not sync to the
+          internet.
+        </p>
+        <div class="admin-actions">
+          <button id="exportCsv" class="btn" type="button">Export CSV</button>
+        </div>
+        <div id="studentsSummary" class="summary"></div>
+        <div class="table-wrapper">
+          <table class="table" id="studentsTable">
+            <thead>
+              <tr>
+                <th>Student</th>
+                <th>School</th>
+                <th>Completed</th>
+                <th>Total Lessons</th>
+                <th>Completion %</th>
+                <th>Last Active</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Hidden route: /admin</p>
+    </footer>
+
+    <script src="./admin.js"></script>
+  </body>
+</html>

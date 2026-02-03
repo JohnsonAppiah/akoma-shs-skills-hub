@@ -1,0 +1,58 @@
+{
+  "pillarId": "communication-soft-skills",
+  "pillarName": "Communication & Soft Skills",
+  "lessons": [
+    {
+      "id": "cs-1",
+      "title": "Active Listening",
+      "text": "Active listening means paying full attention when someone speaks. You listen without interrupting, ask questions, and repeat key points to show you understand.",
+      "video": {
+        "title": "Active Listening (offline placeholder)",
+        "duration": "2 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is active listening?",
+          "options": ["Paying full attention", "Thinking about your phone", "Interrupting"],
+          "answer": 0
+        },
+        {
+          "question": "How can you show you understand?",
+          "options": ["Ask a question", "Walk away", "Change the topic"],
+          "answer": 0
+        },
+        {
+          "question": "When should you interrupt?",
+          "options": ["Only when necessary", "All the time", "Before they finish"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "cs-2",
+      "title": "Public Speaking Basics",
+      "text": "Good public speaking starts with preparation. Practice your message, speak clearly, and make eye contact. Simple notes can help you stay focused.",
+      "video": {
+        "title": "Public Speaking Basics (offline placeholder)",
+        "duration": "3 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What helps you speak well?",
+          "options": ["Preparation", "No practice", "Speaking too fast"],
+          "answer": 0
+        },
+        {
+          "question": "What should you do with your voice?",
+          "options": ["Speak clearly", "Whisper", "Mumble"],
+          "answer": 0
+        },
+        {
+          "question": "Why use simple notes?",
+          "options": ["To stay focused", "To forget your topic", "To avoid learning"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

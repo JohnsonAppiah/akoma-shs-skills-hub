@@ -1,0 +1,58 @@
+{
+  "pillarId": "financial-literacy",
+  "pillarName": "Financial Literacy",
+  "lessons": [
+    {
+      "id": "fl-1",
+      "title": "Budgeting Basics",
+      "text": "A budget is a simple plan for how you will use your money. It helps you know how much you have, how much you must spend, and how much you can save. Start by listing your income, then list your needs, then your wants.",
+      "video": {
+        "title": "Budgeting Basics (offline placeholder)",
+        "duration": "2 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is the first step in making a budget?",
+          "options": ["Buy what you want", "List your income", "Borrow money"],
+          "answer": 1
+        },
+        {
+          "question": "Which is a need?",
+          "options": ["Food", "New shoes for fashion", "Movie ticket"],
+          "answer": 0
+        },
+        {
+          "question": "Why is a budget useful?",
+          "options": ["It hides your money", "It helps you plan spending", "It makes money appear"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "fl-2",
+      "title": "Saving and Emergency Funds",
+      "text": "Saving means keeping some money for later. An emergency fund is money saved for unexpected problems like sickness or repairs. Even small, regular savings can grow over time.",
+      "video": {
+        "title": "Saving for Emergencies (offline placeholder)",
+        "duration": "3 minutes"
+      },
+      "quiz": [
+        {
+          "question": "What is an emergency fund for?",
+          "options": ["Unexpected problems", "Buying snacks", "Showing off"],
+          "answer": 0
+        },
+        {
+          "question": "Which habit helps savings grow?",
+          "options": ["Saving a little regularly", "Only saving once a year", "Spending first"],
+          "answer": 0
+        },
+        {
+          "question": "When should you use your emergency fund?",
+          "options": ["When there is a real problem", "Every weekend", "When you are bored"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
